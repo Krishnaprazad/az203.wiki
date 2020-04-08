@@ -1,2 +1,1 @@
-Welcome to the az203 wiki!
-Removing old content
+This is az203 wiki
